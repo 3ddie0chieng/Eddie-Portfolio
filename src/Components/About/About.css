@@ -144,3 +144,53 @@
         font-size: 16px;
     }
 }
+@media(min-width:891px) and (max-width:1200px){
+    .about{
+        margin-right: 70px;
+        margin-left: 70px;
+    }
+    .about-section{
+        gap: 48px;
+    }
+}
+@media(max-width:600px){
+    .about{
+        gap: 40px;
+        margin: 48px 20px;
+    }
+    .about-title h1{
+        padding: 0;
+        font-size: 40px;
+    }
+    .about-title img{
+        width: 100px;
+        right: -16px;
+    }
+    .about-right{
+        gap: 40px;
+    }
+    .about-para{
+        font-size: 16px;
+        line-height: 27px;
+    }
+    .about-skill{
+        gap: 12px;
+    }
+    .about-skill p{
+        min-width: 110px;
+        font-size: 16px;
+    }
+    .about-skill hr{
+        max-width: calc(100% - 122px);
+    }
+    .about-achievements{
+        gap: 8px;
+        margin-bottom: 32px;
+    }
+    .about-achievement h1{
+        font-size: 28px;
+    }
+    .about-achievement p{
+        font-size: 12px;
+    }
+}

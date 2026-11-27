@@ -1,7 +1,11 @@
 .navbar{
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    background: #161513;
     margin: 7px 120px 79px;
 }
 .nav-menu{
@@ -85,5 +89,29 @@
         padding-left: 100px;
         flex-direction: row;
         gap: 20px;
+    }
+}
+@media(max-width:600px){
+    .navbar{
+        margin: 0 16px 48px;
+    }
+    .nav-logo{
+        width: 100px;
+        height: 100px;
+    }
+    .nav-mob-open{
+        right: 16px;
+    }
+    .nav-menu{
+        width: min(350px, 85vw);
+    }
+    .nav-mob-close{
+        left: auto;
+        align-self: flex-end;
+        margin-right: 24px;
+    }
+    .nav-menu li{
+        padding-left: 40px;
+        font-size: 24px;
     }
 }

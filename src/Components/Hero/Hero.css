@@ -84,3 +84,34 @@
         border-radius: 40px;
     }
 }
+@media(max-width:600px){
+    .hero{
+        gap: 24px;
+        padding: 0 20px;
+    }
+    .hero-img{
+        width: 190px !important;
+        height: 190px;
+        margin-top: 30px;
+    }
+    .hero h1{
+        width: 100%;
+        margin-top: 0;
+        font-size: clamp(32px, 9vw, 42px);
+    }
+    .hero p{
+        width: 100%;
+        font-size: 16px;
+        line-height: 27px;
+    }
+    .hero-action{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: 16px;
+    }
+    .hero-connect,
+    .hero-resume{
+        padding: 16px 20px;
+    }
+}

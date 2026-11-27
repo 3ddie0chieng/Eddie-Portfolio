@@ -17,7 +17,7 @@ const About = () => {
             <div className="about-right">
                 <div className="about-para">
                     <p>
-                        I am a Junior Frontend Developer with 2+ years of experience designing and developing responsive, user-friendly web applications. I specialize in modern JavaScript frameworks like React.js with a strong foundation in HTML, CSS, and Git for version control. Over the course of my career, I've had the opportunity to work with some organizations, contributing to their digital success through intuitive UI, clean code, and scalable front-end architecture. 
+                        I am a Junior Frontend Developer with 2+ years of experience designing and developing responsive, user-friendly web applications. I specialize in modern JavaScript frameworks like React.js with a strong foundation in HTML, CSS, and Git for version control. Over the course of my career, I've had the opportunity to work with some organizations, contributing to their digital success through intuitive UI, clean code, and scalable front-end architecture.
                     </p>
                     <p>
                         I'm passionate about turning design concepts into functional, accessible web interfaces that not only look great but also perform reliably across devices. Whether collaborating in teams or taking ownership of solo projects, I bring consistency, curiosity, and dedication to every build.
